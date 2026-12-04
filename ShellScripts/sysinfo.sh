@@ -23,7 +23,6 @@ free -h | awk 'NR==2 {print "Total Memory: "$2 "\nUsed Memory: "$3}'
 
 echo
 echo "Top 3 CPU Processes:"
-ps -eo pid,comm,%cpu --sort=-%cpu | head -4
-
+ps aux --sort=-%cpu | head -4
 echo
 echo "Report generated successfully."
