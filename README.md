@@ -36,3 +36,16 @@ My goal is to improve my programming skills and become a better software develop
 ---
 
 Created by Nitesh Kumar
+## Project Screenshots
+
+### GitHub Profile
+![GitHub Profile](Screenshots/github_profile.png)
+
+### LinkedIn Profile
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
+
+### Backup Script Demo
+![Backup Demo](Screenshots/backup_demo.png)
+
+### Portfolio Website
+![Portfolio Website](Screenshots/portfolio_website.png)
