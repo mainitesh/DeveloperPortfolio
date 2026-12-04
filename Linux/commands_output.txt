@@ -1,0 +1,74 @@
+===== ls -la ~ =====
+total 196
+drwxr-x--- 23 nitesh nitesh  4096 Dec  4 06:02 .
+drwxr-xr-x  3 root   root    4096 Oct  5 06:30 ..
+-rw-------  1 nitesh nitesh  7485 Nov 13 21:33 .bash_history
+-rw-r--r--  1 nitesh nitesh   220 Feb 13  2026 .bash_logout
+-rw-r--r--  1 nitesh nitesh  3771 Feb 13  2026 .bashrc
+drwx------ 16 nitesh nitesh  4096 Nov 13 20:23 .cache
+drwx------ 18 nitesh nitesh  4096 Nov 13 19:21 .config
+-rw-rw-r--  1 nitesh nitesh    57 Dec  4 06:02 .gitconfig
+drwx------  4 nitesh nitesh  4096 Oct  5 07:12 .local
+-rw-r--r--  1 nitesh nitesh   807 Feb 13  2026 .profile
+drwx------  2 nitesh nitesh  4096 Oct  5 07:12 .ssh
+drwxr-xr-x  2 nitesh nitesh  4096 Oct  9 06:26 Desktop
+drwxrwxr-x  8 nitesh nitesh  4096 Dec  4 06:00 DeveloperPortfolio
+drwxr-xr-x  2 nitesh nitesh  4096 Oct  5 07:12 Documents
+drwxr-xr-x  4 nitesh nitesh  4096 Oct 30 21:41 Downloads
+drwxr-xr-x  2 nitesh nitesh  4096 Oct  5 07:12 Music
+d--x--xrwx  2 nitesh nitesh  4096 Oct  5 07:12 Pictures
+drwxr-xr-x  2 nitesh nitesh  4096 Oct  5 07:12 Public
+drwxr-xr-x  2 nitesh nitesh  4096 Oct  5 07:12 Templates
+drwxr-xr-x  2 nitesh nitesh  4096 Oct  5 07:12 Videos
+drwxrwxr-x  5 nitesh nitesh  4096 Nov 13 20:22 botnev
+-rw-rw-r--  1 nitesh nitesh    32 Oct  9 13:08 combine.txt
+drwxrwxr-x  2 nitesh nitesh  4096 Oct 30 21:39 cse103_backups
+drwxrwxr-x  3 nitesh nitesh  4096 Oct 26 11:15 cse103_lab
+---x--xrwx  1 nitesh nitesh    19 Oct  9 13:05 file1.txt
+-rw-rw-r--  1 nitesh nitesh    13 Oct  9 13:05 file2.txt
+drwxrwxr-x  3 nitesh nitesh  4096 Nov 13 19:21 go
+-rw-rw-r--  1 nitesh nitesh    19 Oct 23 13:53 h.sh
+-rw-------  1 nitesh nitesh    12 Oct 23 13:50 helloo.sh.save
+-rw-rw-r--  1 nitesh nitesh     0 Nov 13 21:03 hq_top3_1794584012.txt
+-rw-rw-r--  1 nitesh nitesh     0 Nov 13 21:03 hq_top3_1794584017.txt
+-rw-rw-r--  1 nitesh nitesh 28073 Nov 13 21:09 hq_top3_1794584361.txt
+drwx------  2 nitesh nitesh  4096 Oct  9 13:44 lab
+-rw-rw-r--  1 nitesh nitesh     0 Nov 13 21:25 live_vps_ips.txt
+-rw-r--r--  1 root   root       0 Nov 13 21:27 scan_out.txt
+-rw-r--r--  1 root   root       0 Nov 13 21:09 scan_out_1794584378.txt
+-rw-rw-r--  1 nitesh nitesh     0 Nov 13 21:19 scanned_ips_1794584908.txt
+-rw-rw-r--  1 nitesh nitesh  9763 Nov 13 21:08 scanner_bot.py
+-rw-------  1 nitesh nitesh     1 Nov 13 20:45 scanner_bot.py.save
+drwx------  6 nitesh nitesh  4096 Oct 30 21:00 snap
+drwxrwxr-x  2 nitesh nitesh  4096 Nov 13 19:44 sshbot
+-rw-rw-r--  1 nitesh nitesh    95 Oct 23 14:03 sum.sh
+-rw-rw-r--  1 nitesh nitesh   301 Nov 13 21:26 targets.txt
+drwxrwxr-x  2 nitesh nitesh  4096 Oct  9 13:47 testdir
+-rw-rw-r--  1 nitesh nitesh  5645 Nov 20 14:19 users.json
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  1.2  0.5  26812 17916 ?        Ss   05:46   0:22 /usr/lib/systemd/systemd --switched-root --system --deserialize=56 auto automatic-ubiquity noprompt
+root           2  0.0  0.0      0     0 ?        S    05:46   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    05:46   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   05:46   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   05:46   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   05:46   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   05:46   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   05:46   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I    05:46   0:01 [kworker/0:0-events]
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           652M  2.6M  650M   1% /run
+/dev/sda2        40G   12G   26G  32% /
+tmpfs           1.6G     0  1.6G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.6G  8.0K  1.6G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           326M   84K  326M   1% /run/user/1000
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.2Gi       1.4Gi       584Mi        20Mi       1.5Gi       1.8Gi
+Swap:          3.7Gi        20Ki       3.7Gi
