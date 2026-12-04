@@ -3,7 +3,7 @@
 ==================================
 Name: Nitesh Kumar
 Roll Number: 2601730042
-Date: Fri Dec  4 06:20:22 AM IST 2026
+Date: Fri Dec  4 12:04:21 PM IST 2026
 
 CPU Information:
 Model name:                              Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz
@@ -11,12 +11,12 @@ CPU(s):                                  2
 
 Memory Information:
 Total Memory: 3.2Gi
-Used Memory: 1.4Gi
+Used Memory: 1.3Gi
 
 Top 3 CPU Processes:
-    PID COMMAND         %CPU
-   8729 ps               150
-   8730 head            50.0
-   8721 tee             10.0
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+nitesh      4319  800  0.1  12504  4880 pts/0    R+   12:04   0:00 ps aux --sort=-%cpu
+nitesh      4311 15.3  0.2  17652  7888 pts/0    S+   12:04   0:00 tee ShellScripts/sysinfo_output.txt
+nitesh      4310  7.6  0.1  11416  3708 pts/0    S+   12:04   0:00 /usr/bin/bash
 
 Report generated successfully.
